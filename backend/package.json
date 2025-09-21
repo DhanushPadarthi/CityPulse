@@ -1,0 +1,42 @@
+{
+  "name": "sih-backend",
+  "version": "1.0.0",
+  "description": "Backend server for SIH Issue Management System",
+  "main": "server.js",
+  "scripts": {
+    "dev": "nodemon server.js",
+    "start": "node server.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "bcrypt": "^5.1.1",
+    "cloudinary": "^2.7.0",
+    "compression": "^1.8.1",
+    "cors": "^2.8.5",
+    "dotenv": "^16.6.1",
+    "express": "^4.21.2",
+    "express-rate-limit": "^6.11.2",
+    "express-validator": "^7.2.1",
+    "firebase": "^12.3.0",
+    "firebase-admin": "^11.11.1",
+    "helmet": "^7.2.0",
+    "joi": "^18.0.1",
+    "jsonwebtoken": "^9.0.2",
+    "morgan": "^1.10.1",
+    "multer": "^1.4.5-lts.1",
+    "nodemailer": "^7.0.6",
+    "twilio": "^5.10.0",
+    "uuid": "^13.0.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.10"
+  },
+  "keywords": [
+    "nodejs",
+    "express",
+    "firebase",
+    "rest-api"
+  ],
+  "author": "SIH Team",
+  "license": "MIT"
+}
